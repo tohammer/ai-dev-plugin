@@ -8,7 +8,7 @@ to `docs/architecture.md` or an ADR.
 Goal: 1.0.0, a promise that what projects depend on does not break
 without a major version. Items in rough order:
 
-1. Run devflow on Copilot after updating to 0.2.0: model names
+1. Run devflow on Copilot after updating to 0.2.1: model names
    `claude-haiku-5.5` and `claude-opus-5.5`, whether its dispatch tool
    takes an effort (ADR 0017; record the answer in
    `docs/architecture.md`), and whether the SessionStart hook brings
